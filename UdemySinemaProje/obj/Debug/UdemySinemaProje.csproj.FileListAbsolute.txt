@@ -1,0 +1,17 @@
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\bin\Debug\UdemySinemaProje.exe.config
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\bin\Debug\UdemySinemaProje.exe
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\bin\Debug\UdemySinemaProje.pdb
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.csprojResolveAssemblyReference.cache
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.frmAnasayfa.resources
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.Pages.Film.frmFilmIslemleri.resources
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.Pages.Film.frmFilmListesi.resources
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.Properties.Resources.resources
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.csproj.GenerateResource.Cache
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.exe.licenses
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.exe
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.pdb
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.Pages.Kasa.frmGCIslemleri.resources
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.Pages.Kasa.frmKasaFormu.resources
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.Pages.Kasa.frmKasaListesi.resources
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.Pages.Musteri.frmMusteriIslemleri.resources
+D:\Users\BAHA\Documents\Visual Studio 2013\Projects\UdemySinemaProje\UdemySinemaProje\obj\Debug\UdemySinemaProje.Pages.Musteri.frmMusteriListesi.resources

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="SinemaDB">
+  <DataContextMoniker Name="/SinemaDBDataContext" />
+  <nestedChildShapes>
+    <classShape Id="7e60ff41-e713-4292-8814-5910caee4ddf" absoluteBounds="1.125, 0.875, 2, 4.0785139973958326">
+      <DataClassMoniker Name="/SinemaDBDataContext/TblFilm" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5a91273e-5ced-463c-a052-b1814bcc295e" absoluteBounds="1.1400000000000001, 1.335, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="cb2a7392-c626-499e-ad5e-d3e5a5d6897f" absoluteBounds="4.375, 1, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/SinemaDBDataContext/TblKasa" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1e90ccd6-4823-4a4f-9d9d-d34c0cf26534" absoluteBounds="4.39, 1.46, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="08e7526c-aa9b-41ed-966b-2d647318a891" absoluteBounds="4.75, 3.875, 2, 3.5016097005208326">
+      <DataClassMoniker Name="/SinemaDBDataContext/TblKasaHar" />
+      <nestedChildShapes>
+        <elementListCompartment Id="9fbc5594-fb7a-4291-ab23-b33dbc57fc3a" absoluteBounds="4.765, 4.335, 1.9700000000000002, 2.941609700520833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a226b99b-4d43-4238-b44d-717b15702de4" absoluteBounds="7.75, 1.25, 2, 2.5401025390625">
+      <DataClassMoniker Name="/SinemaDBDataContext/TblMusteri" />
+      <nestedChildShapes>
+        <elementListCompartment Id="012bd589-3634-409f-a251-3053dd713ca0" absoluteBounds="7.765, 1.71, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="UdemySinema" Class="SinemaDBDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=.\SQLEXPRESS;Initial Catalog=UdemySinema;Integrated Security=True" SettingsObjectName="UdemySinemaProje.Properties.Settings" SettingsPropertyName="UdemySinemaConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.TblFilm" Member="TblFilms">
+    <Type Name="TblFilm">
+      <Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="FilmKodu" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FilmAd" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="FilmTuru" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FilmAfisi" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="FilmMensei" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Oyuncu" Type="System.String" DbType="NVarChar(250)" CanBeNull="true" />
+      <Column Name="Yonetmen" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Konu" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Aktif" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="SalonNo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SalonAd" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SalonKod" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SaveUser" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SaveDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EditUser" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EditDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TblKasa" Member="TblKasas">
+    <Type Name="TblKasa">
+      <Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="KasaKodu" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="KasaAd" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Aciklama" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SaveUser" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SaveDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EditUser" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EditDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TblKasaHar" Member="TblKasaHars">
+    <Type Name="TblKasaHar">
+      <Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="KasaKoodu" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="FisNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="BiletNo" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Tarih" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GCKodu" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Tipi" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Tutar" Type="System.Decimal" DbType="Decimal(10,2)" CanBeNull="true" />
+      <Column Name="MusteriId" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Aciklama" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="SaveUser" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SaveDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EditUser" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EditDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TblMusteri" Member="TblMusteris">
+    <Type Name="TblMusteri">
+      <Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MusteriKodu" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MusteriAdi" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MusteriTelefon" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MusteriEmail" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SaveUser" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SaveDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EditUser" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="EditDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>
